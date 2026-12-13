@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- ==================== SEO ==================== -->
+  <title>StaySee Pizza — неаполитанская пицца в Белгороде, доставка и самовывоз</title>
+  <meta name="description" content="StaySee Pizza — неаполитанская пицца из дровяной печи в Белгороде, пр-т Славы 86. Меню с ценами и фото, корзина, доставка по городу и самовывоз ко времени. Звоните: +7 (920) 206-38-84">
+  <meta name="keywords" content="StaySee Pizza, пицца Белгород, доставка пиццы Белгород, неаполитанская пицца, пр-т Славы 86, заказать пиццу">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#DE3B27">
+  <!-- canonical: включите, когда получите постоянный домен, вписав его вместо YOUR_DOMAIN
+       <link rel="canonical" href="https://YOUR_DOMAIN/"> -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="StaySee Pizza">
+  <meta property="og:title" content="StaySee Pizza — неаполитанская пицца в Белгороде">
+  <meta property="og:description" content="22 позиции меню, доставка по городу и самовывоз ко времени. Печём ежедневно с 11:00.">
+  <meta property="og:image" content="assets/photos/chelsea.jpg">
+  <meta property="og:locale" content="ru_RU">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StaySee Pizza — неаполитанская пицца в Белгороде">
+  <meta name="twitter:description" content="Меню с ценами, корзина, доставка и самовывоз. Пр-т Славы, 86.">
+  <meta name="twitter:image" content="assets/photos/chelsea.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍕</text></svg>">
+
+  <!-- Структурированные данные -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "StaySee Pizza",
+    "servesCuisine": "Пицца, итальянская кухня",
+    "telephone": "+7 (920) 206-38-84",
+    "priceRange": "490-1590 RUB",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "проспект Славы, 86",
+      "addressLocality": "Белгород",
+      "addressCountry": "RU"
+    },
+    "openingHours": "Mo-Su 11:00-21:45",
+    "sameAs": ["https://vk.com/stayseepizza"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "68",
+      "bestRating": "5"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body id="top">
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="StaySee Pizza — на главную">
+        <span class="logo__word">STAYSEE</span>
+        <span class="logo__sub">pizza&nbsp;shop</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#menu">Меню</a>
+        <a class="nav__link" href="#reviews">Отзывы</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" data-phone-link href="tel:+79202063884" aria-label="Позвонить в StaySee Pizza">
+          <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V19c0 .6-.4 1-1 1C10.8 20 4 13.2 4 5c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.3 0 .6-.2.9l-2.3 2.2Z"/></svg>
+          <span data-phone-display>+7 (920) 206-38-84</span>
+        </a>
+
+        <!-- Корзина -->
+        <button class="cart-btn" id="cartBtn" type="button" aria-label="Открыть корзину">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"
+                  d="M3 4h2.2l2.1 10.4a1.6 1.6 0 0 0 1.6 1.3h7.9a1.6 1.6 0 0 0 1.6-1.2L20.4 8H6.2"/>
+            <circle cx="9.5" cy="20" r="1.5" fill="currentColor"/>
+            <circle cx="17.5" cy="20" r="1.5" fill="currentColor"/>
+          </svg>
+          <span class="cart-btn__total" id="cartTotalHeader" hidden>0 ₽</span>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+
+        <button class="btn btn--primary btn--sm header__cta" id="headerCheckoutBtn" type="button">Заказать</button>
+
+        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav">
+      <a href="#menu" data-mobile-close>Меню</a>
+      <a href="#reviews" data-mobile-close>Отзывы</a>
+      <a href="#contacts" data-mobile-close>Контакты</a>
+    </nav>
+    <div class="mobile-menu__actions">
+      <a class="btn btn--ghost" data-phone-link href="tel:+79202063884">Позвонить</a>
+      <button class="btn btn--primary" type="button" data-checkout>Заказать</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__eyebrow reveal">Белгород · <span data-address-short>пр-т Славы, 86</span> · ежедневно</p>
+          <h1 class="hero__title reveal">Настроение сегодня — <span class="hero__title-accent">пицца</span></h1>
+          <p class="hero__desc reveal">
+            <b data-brand>StaySee Pizza</b> — неаполитанская пицца из дровяной печи MorelloForni.
+            Тонкое тесто, воздушные бортики, авторские соусы собственного производства.
+            Соберите заказ на сайте — доставка по городу или самовывоз ко времени.
+          </p>
+          <div class="hero__cta reveal">
+            <a class="btn btn--primary btn--lg" href="#menu">🍕 Заказать пиццу</a>
+            <a class="btn btn--ghost btn--lg" href="#menu">Посмотреть меню</a>
+            <a class="btn btn--ghost btn--lg" data-phone-link href="tel:+79202063884">
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V19c0 .6-.4 1-1 1C10.8 20 4 13.2 4 5c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.3 0 .6-.2.9l-2.3 2.2Z"/></svg>
+              <span data-phone-display>+7 (920) 206-38-84</span>
+            </a>
+          </div>
+          <div class="hero__meta reveal">
+            <span class="chip chip--status" id="openStatus" hidden>
+              <span class="dot" aria-hidden="true"></span><span id="openStatusText"></span>
+            </span>
+            <a class="chip chip--rate" data-2gis-link href="https://2gis.ru/belgorod/firm/70000001037848024" target="_blank" rel="noopener">
+              ★ <b data-rating-value>4.6</b> · <span data-rating-source>2ГИС</span>
+            </a>
+            <a class="chip chip--rate" data-yandex-maps-link href="https://yandex.ru/maps/org/steysi_pitstsa/204054002796/" target="_blank" rel="noopener">
+              ★ <b data-yandex-rating-value>4.9</b> · <span data-yandex-rating-source>Яндекс</span>
+            </a>
+            <span class="chip chip--muted">Предзаказ ко времени</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" id="heroVisual" aria-hidden="true">
+          <div class="hero__plate">
+            <div id="heroPizzaVisual"></div>
+            <img class="hero__photo" id="heroPhoto" src="assets/photos/chelsea.jpg" alt="" loading="eager" decoding="async">
+          </div>
+          <span class="float-chip float-chip--1" id="heroChipName">Челси с острым мёдом 🌶️</span>
+          <span class="float-chip float-chip--2" id="heroChipFact">Чоризо, пепперони и острый мёд — самая дерзкая в меню</span>
+          <span class="float-chip float-chip--3" id="heroChipNew">NEW: Хейли · Black Angus</span>
+          <span class="float-chip float-chip--4">🧡 Печём ежедневно</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ МЕНЮ ============ -->
+    <section class="section section--alt menu" id="menu">
+      <div class="container">
+        <h2 class="section__title reveal">Меню StaySee Pizza</h2>
+        <p class="section__lead reveal">Красные — на томатах, белые — на сливочном соусе. Наведите или нажмите на карточку, чтобы увидеть состав целиком.</p>
+
+        <div class="tabs reveal" id="categoryTabs" role="tablist" aria-label="Категории меню"><!-- JS --></div>
+        <div class="grid grid--menu" id="menuGrid"><!-- JS --></div>
+
+        <p class="menu__note reveal">
+          Цены и состав актуальны на ноябрь 2026 г. и могут меняться — уточните по телефону
+          <a data-phone-link href="tel:+79202063884"><span data-phone-display>+7 (920) 206-38-84</span></a>
+          или на <a data-order-link href="https://delivery.restik.com/stayseepizza" target="_blank" rel="noopener">сайте доставки</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ УМНЫЙ ВЫБОР ============ -->
+    <section class="section picker" id="picker">
+      <div class="container">
+        <h2 class="section__title reveal">Не знаешь, какую выбрать?</h2>
+        <p class="section__lead reveal">Скажи, чего хочется — покажем подходящие пиццы из меню.</p>
+
+        <div class="picker__options reveal" id="pickerOptions"><!-- JS --></div>
+        <div class="picker__results" id="pickerResults" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ ОТЗЫВЫ ============ -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title reveal">Что говорят гости</h2>
+            <p class="section__lead reveal">Настоящие отзывы из 2ГИС и Яндекс.Карт — ничего не придумывали.</p>
+          </div>
+          <div class="section__rates reveal">
+            <a class="chip chip--rate chip--lg" data-2gis-link href="https://2gis.ru/belgorod/firm/70000001037848024/tab/reviews" target="_blank" rel="noopener">
+              ★ <b data-rating-value>4.6</b> · <span data-rating-votes>93 оценки · 68 отзывов</span>
+            </a>
+            <a class="chip chip--rate chip--lg" data-yandex-maps-reviews-link href="https://yandex.ru/maps/org/steysi_pitstsa/204054002796/reviews/" target="_blank" rel="noopener">
+              ★ <b data-yandex-rating-value>4.9</b> · <span data-yandex-rating-votes>313 отзывов · 640 оценок</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="reviews__grid" id="reviewsGrid"><!-- JS --></div>
+
+        <div class="reviews__links reveal">
+          <a class="link-arrow" data-2gis-link href="https://2gis.ru/belgorod/firm/70000001037848024/tab/reviews" target="_blank" rel="noopener">Все отзывы на 2ГИС →</a>
+          <a class="link-arrow" data-yandex-maps-reviews-link href="https://yandex.ru/maps/org/steysi_pitstsa/204054002796/reviews/" target="_blank" rel="noopener">Все отзывы на Яндексе →</a>
+        </div>
+
+        <p class="reviews__disclaimer reveal">
+          ⚠️ Часть текстов с Яндекс.Карт обрезана в самом источнике (кнопка «Читать ещё») —
+          они приведены дословно вместе с многоточием, дописывать за авторов мы не стали.
+          Все отзывы ведут на первоисточник: <b>4.9 на Яндекс.Картах</b> при 313 отзывах.
+        </p>
+
+        <div class="reviews__cta reveal">
+          <p>Голодны? Это поправимо.</p>
+          <button class="btn btn--primary" type="button" data-checkout>🍕 Собрать заказ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ФИНАЛЬНЫЙ CTA ============ -->
+    <section class="section cta-final">
+      <div class="container cta-final__inner reveal">
+        <h2>Попробуешь?</h2>
+        <p>Соберите заказ в корзине — или просто позвоните, поможем выбрать.</p>
+        <div class="cta-final__buttons">
+          <button class="btn btn--primary btn--xl" type="button" data-checkout>Заказать пиццу</button>
+          <a class="btn btn--ghost btn--xl" data-phone-link href="tel:+79202063884">Позвонить</a>
+        </div>
+        <p class="cta-final__hint">Печём ежедневно · Самовывоз: <span data-address-short>пр-т Славы, 86</span></p>
+      </div>
+    </section>
+
+    <!-- ============ КОНТАКТЫ ============ -->
+    <section class="section section--alt contacts" id="contacts">
+      <div class="container">
+        <h2 class="section__title reveal">Контакты</h2>
+        <div class="contacts__grid">
+          <div class="contacts__cards">
+            <div class="contact-card reveal">
+              <span class="contact-card__label">Адрес</span>
+              <span class="contact-card__value" data-address>г. Белгород, проспект Славы, 86</span>
+              <a class="link-arrow" data-2gis-link href="https://2gis.ru/belgorod/firm/70000001037848024" target="_blank" rel="noopener">Построить маршрут →</a>
+            </div>
+            <div class="contact-card reveal">
+              <span class="contact-card__label">Телефон</span>
+              <a class="contact-card__value contact-card__value--phone" data-phone-link href="tel:+79202063884"><span data-phone-display>+7 (920) 206-38-84</span></a>
+              <span class="contact-card__hint">Звонки — быстрее всего: подскажем с выбором</span>
+            </div>
+            <div class="contact-card reveal">
+              <span class="contact-card__label">График</span>
+              <span class="contact-card__value" data-hours>ежедневно, 11:00–21:45</span>
+              <span class="contact-card__hint" data-delivery-hours>Доставка: 11:00–21:30</span>
+            </div>
+            <div class="contact-card reveal">
+              <span class="contact-card__label">Соцсети</span>
+              <a class="contact-card__value" data-vk-link href="https://vk.com/stayseepizza" target="_blank" rel="noopener">VK: @stayseepizza</a>
+              <span class="contact-card__hint">Новости, сезонные пиццы и вкусные фото</span>
+            </div>
+          </div>
+
+          <div class="contacts__order reveal">
+            <h3>Заказать</h3>
+            <p>Корзина и оформление работают прямо на сайте. Или позвоните — примем заказ так же быстро.</p>
+            <button class="btn btn--primary btn--lg" type="button" data-checkout>🍕 Оформить заказ</button>
+            <a class="btn btn--ghost btn--lg" data-phone-link href="tel:+79202063884">Позвонить</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__word logo__word--footer">STAYSEE PIZZA</span>
+        <p>Неаполитанская пицца · Белгород · <span data-address-short>пр-т Славы, 86</span></p>
+      </div>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#menu">Меню</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+        <a data-vk-link href="https://vk.com/stayseepizza" target="_blank" rel="noopener">VK</a>
+      </nav>
+      <button class="btn btn--primary btn--sm" type="button" data-checkout>Заказать</button>
+    </div>
+    <div class="container footer__legal">
+      <p>
+        Учебный концепт-редизайн — не официальный сайт компании. Меню, цены, фото и отзывы
+        собраны из открытых источников (menu.restik.com, 2ГИС, VK) и актуальны на ноябрь 2026 г.
+        Оформление заказа работает в демо-режиме: заказы не отправляются на сервер.
+        Зоны доставки и их стоимость — черновые, требуют подтверждения у владельца.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Фиксированная мобильная панель: корзина + звонок -->
+  <div class="mobile-cta" id="mobileCtaBar">
+    <a class="mobile-cta__call" data-phone-link href="tel:+79202063884">
+      <svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V19c0 .6-.4 1-1 1C10.8 20 4 13.2 4 5c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.3 0 .6-.2.9l-2.3 2.2Z"/></svg>
+      Позвонить
+    </a>
+    <button class="mobile-cta__order" type="button" id="mobileCartBtn">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"
+              d="M3 4h2.2l2.1 10.4a1.6 1.6 0 0 0 1.6 1.3h7.9a1.6 1.6 0 0 0 1.6-1.2L20.4 8H6.2"/>
+        <circle cx="9.5" cy="20" r="1.5" fill="currentColor"/>
+        <circle cx="17.5" cy="20" r="1.5" fill="currentColor"/>
+      </svg>
+      Корзина · <span id="mobileCartTotal">0 ₽</span>
+    </button>
+  </div>
+
+  <!-- ============ КАРТОЧКА ПИЦЦЫ (модалка) ============ -->
+  <div class="modal" id="pizzaModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__window">
+      <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">✕</button>
+      <div class="modal__visual" id="modalVisual"></div>
+      <div class="modal__body">
+        <span class="modal__cat" id="modalCat"></span>
+        <h3 class="modal__title" id="modalTitle"></h3>
+        <p class="modal__desc" id="modalDesc"></p>
+        <div class="modal__price-row">
+          <span class="modal__price" id="modalPrice"></span>
+          <span class="modal__weight" id="modalWeight"></span>
+        </div>
+        <div class="modal__actions" id="modalControls"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ КОРЗИНА (drawer) ============ -->
+  <div class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="drawer__backdrop" data-close-cart></div>
+    <aside class="drawer__panel">
+      <header class="drawer__head">
+        <h2 id="cartTitle">Ваш заказ</h2>
+        <button class="drawer__close" type="button" id="cartClose" data-close-cart aria-label="Закрыть корзину">✕</button>
+      </header>
+
+      <div class="drawer__scroll">
+        <p class="drawer__empty" id="cartEmpty">
+          Пока пусто. <a href="#menu" data-close-cart>Перейти в меню →</a>
+        </p>
+        <ul class="cart-list" id="cartList"></ul>
+      </div>
+
+      <footer class="drawer__foot" id="cartFoot" hidden>
+        <div class="drawer__row">
+          <span>Блюда</span>
+          <b id="cartSum">0 ₽</b>
+        </div>
+        <p class="drawer__hint">Стоимость доставки посчитаем при оформлении — по выбранной зоне.</p>
+        <div class="drawer__btns">
+          <button class="btn btn--primary btn--lg" type="button" id="cartCheckoutBtn">Оформить заказ</button>
+          <button class="btn btn--ghost btn--sm" type="button" id="cartClearBtn">Очистить</button>
+        </div>
+      </footer>
+    </aside>
+  </div>
+
+  <!-- ============ ОФОРМЛЕНИЕ ЗАКАЗА (модалка) ============ -->
+  <div class="modal modal--checkout" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="coTitle" hidden>
+    <div class="modal__backdrop" data-close-checkout></div>
+    <div class="modal__window modal__window--wide">
+      <button class="modal__close" type="button" data-close-checkout aria-label="Закрыть">✕</button>
+
+      <!-- --- Форма --- -->
+      <div class="checkout" id="checkoutFormView">
+        <h2 id="coTitle">Оформление заказа</h2>
+
+        <div class="mode-switch" role="group" aria-label="Способ получения">
+          <button class="mode-switch__btn is-active" type="button" data-checkout-mode="delivery" aria-pressed="true">Доставка</button>
+          <button class="mode-switch__btn" type="button" data-checkout-mode="pickup" aria-pressed="false">Самовывоз</button>
+        </div>
+
+        <div class="checkout__cols">
+          <form class="co-form" id="coForm" novalidate>
+            <div class="field">
+              <label for="coName">Как вас зовут <span aria-hidden="true">*</span></label>
+              <input id="coName" name="name" type="text" autocomplete="name" required placeholder="Например, Анна">
+              <span class="field__error" role="alert"></span>
+            </div>
+
+            <div class="field">
+              <label for="coPhone">Телефон <span aria-hidden="true">*</span></label>
+              <input id="coPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7 (___) ___-__-__">
+              <span class="field__error" role="alert"></span>
+            </div>
+
+            <div id="coDeliveryFields">
+              <div class="field">
+                <label for="coAddress">Улица и дом <span aria-hidden="true">*</span></label>
+                <input id="coAddress" name="street" type="text" autocomplete="street-address" placeholder="ул. Попова, 38">
+                <span class="field__error" role="alert"></span>
+              </div>
+              <div class="field-row">
+                <div class="field"><label for="coFlat">Квартира</label><input id="coFlat" name="flat" type="text" inputmode="numeric" placeholder="47"></div>
+                <div class="field"><label for="coEntrance">Подъезд</label><input id="coEntrance" name="entrance" type="text" inputmode="numeric" placeholder="2"></div>
+                <div class="field"><label for="coFloor">Этаж</label><input id="coFloor" name="floor" type="text" inputmode="numeric" placeholder="5"></div>
+                <div class="field"><label for="coIntercom">Домофон</label><input id="coIntercom" name="intercom" type="text" placeholder="27"></div>
+              </div>
+            </div>
+
+            <div id="coPickupFields" hidden>
+              <p class="co-pickup">
+                Забирать здесь: <b data-address>г. Белгород, проспект Славы, 86</b>.
+                <span data-hours>ежедневно, 11:00–21:45</span>. Доставка — бесплатно.
+              </p>
+            </div>
+
+            <fieldset class="co-zones" id="coDeliveryZoneBlock">
+              <legend>Зона доставки <span aria-hidden="true">*</span></legend>
+              <div class="zones-radio" id="coZones"><!-- JS --></div>
+              <span class="field__error" id="coZoneError" role="alert"></span>
+              <p class="co-zone-hint" id="coZoneHint"></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="coComment">Комментарий к заказу</label>
+              <textarea id="coComment" name="comment" rows="2" placeholder="Например: позвонить за 10 минут, код подъезда 123"></textarea>
+            </div>
+
+            <button class="btn btn--primary btn--lg co-submit" type="submit" id="coSubmitBtn">ОФОРМИТЬ ЗАКАЗ</button>
+            <p class="co-legal">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+          </form>
+
+          <aside class="co-summary">
+            <h3>Ваш заказ</h3>
+            <p class="co-empty-warn" id="coEmptyWarn" hidden>Корзина пуста — добавьте блюда из меню.</p>
+            <div class="co-items" id="coItems"><!-- JS --></div>
+            <dl class="co-totals">
+              <div><dt>Блюда (<span id="coItemsCount">0</span>)</dt><dd id="coSum">0 ₽</dd></div>
+              <div><dt>Доставка</dt><dd id="coDelivery">—</dd></div>
+              <div class="co-totals__final"><dt>Итого</dt><dd id="coTotal">0 ₽</dd></div>
+            </dl>
+            <button class="btn btn--ghost btn--sm" type="button" data-close-checkout>Добавить ещё блюдо</button>
+          </aside>
+        </div>
+      </div>
+
+      <!-- --- Успех (демо) --- -->
+      <div class="checkout checkout--done" id="checkoutSuccessView" hidden>
+        <div class="done">
+          <span class="done__check" aria-hidden="true">✓</span>
+          <h2>Заказ <span id="coDoneId"></span> принят</h2>
+          <p class="done__total">Сумма к оплате: <b id="coDoneTotal"></b></p>
+          <p class="done__mode" id="coDoneMode"></p>
+
+          <div class="done__demo">
+            <b>Это демонстрационный поток.</b> Бэкенда нет, поэтому заказ сохранился
+            только в вашем браузере (<code>localStorage</code>) и не ушёл официанту.
+            Для настоящего приёма заказов подключите API — см. README, раздел
+            «Как сделать приём заказов реальным».
+          </div>
+
+          <p class="done__call">
+            Хотите гарантированно и быстрее — позвоните:
+            <a id="coDonePhone" data-phone-link href="tel:+79202063884">+7 (920) 206-38-84</a>
+          </p>
+
+          <button class="btn btn--primary btn--lg" type="button" id="coDoneClose">Готово</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== СКРИПТЫ ====================
+       Порядок важен: данные → логика → инициализация -->
+  <script src="js/data/config.js"></script>
+  <script src="js/data/pizzas.js"></script>
+  <script src="js/data/reviews.js"></script>
+  <script src="js/pizza-visual.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
